@@ -53,7 +53,7 @@ P=[
   good="Anyone whose pay is not the same every month.",
   note="This is an organizing tool. It is not financial, tax or legal advice."),
 ]
-NAV='<a href="/">Home</a><a href="/shop.html">Shop</a><a href="/free.html">Free sample</a><a href="/faq.html">How it works</a><a href="/about.html">About</a>'
+NAV='<a href="/">Home</a><a href="/shop.html">Shop</a><a href="/ideas.html">Ideas</a><a href="/free.html">Free sample</a><a href="/faq.html">How it works</a><a href="/about.html">About</a>'
 CSS="""
 :root{--navy:#1f2d4f;--gold:#c9a24b;--cream:#fbf6ea;--ink:#2b2b2b;--muted:#5f6670}
 *{box-sizing:border-box}body{margin:0;color:var(--ink);background:#fff;font:17px/1.65 system-ui,-apple-system,Segoe UI,sans-serif}
@@ -120,6 +120,71 @@ page("/faq.html","How it works and FAQ | Paper Sparks Studio GA","How to buy, do
 <details><summary>I cannot open or download my file.</summary><p>Use the download link Payhip gives you after checkout, or contact us through the Payhip shop and we will help.</p></details>
 <details><summary>Do the colors look the same when printed?</summary><p>Printers and screens differ a little, so colors can vary.</p></details>
 <details><summary>Is the budget planner financial advice?</summary><p>No. It is an organizing tool only. For taxes or financial decisions, ask a qualified professional.</p></details>''')
+# guides appended to build_site.py at build time
+GUIDES=[
+dict(slug="baby-shower-games-you-can-print",title="Baby Shower Games You Can Print at Home",prod="baby-shower-table-games-printables",
+ desc="Easy baby shower games to print at home: bingo, word scramble, wish cards and advice cards, with tips for running each one.",
+ body="""<p>Baby shower games work best when they are short, easy to explain and do not embarrass anyone. These four are simple to print and run, and guests of any age can join in.</p>
+<h2>1. Baby shower bingo</h2><p>Give each guest a bingo card filled with baby items. As the mom-to-be opens gifts, guests mark what they see. The first person with five in a row calls out bingo. Use different cards for each guest so there is not a tie every time.</p>
+<h2>2. Baby word scramble</h2><p>Print one sheet per guest and set a timer for three to five minutes. Words like diaper, rattle, blanket and lullaby are familiar enough that most people can solve them. Keep an answer key for the host.</p>
+<h2>3. Wishes for baby</h2><p>Each guest writes a short wish or hope for the baby on a card. Collect them in a box. Parents often keep these long after the shower is over.</p>
+<h2>4. Advice for mom and dad</h2><p>Guests write one tip, serious or funny. Read a few aloud and give the rest to the parents. It works as a game and as a keepsake.</p>
+<h2>Tips for a smooth shower</h2><ul><li>Print games on regular paper and cards on card stock.</li><li>Put pens on every table so guests can start as soon as they sit down.</li><li>Keep prizes small. A candle, a snack or a small plant is plenty.</li><li>Plan about 20 to 30 minutes of games so the party does not drag.</li></ul>"""),
+dict(slug="easter-egg-hunt-clue-ideas",title="Easter Egg Hunt Clue Ideas for Kids",prod="easter-spring-table-printables",
+ desc="Simple Easter egg hunt clue ideas for kids, with tips for hiding eggs indoors or outdoors and a golden egg finale.",
+ body="""<p>A clue-based egg hunt turns a quick scramble into a small adventure. You need numbered clue cards, a few hiding spots and some plastic eggs.</p>
+<h2>How a clue hunt works</h2><p>Number the clue cards from one to eight. Hide clue one where kids will start. Each clue points to the next hiding place, and each place holds an egg and the next clue. The last clue leads to the golden egg and a prize.</p>
+<h2>Clue ideas for young kids</h2><ul><li>"I keep your food cold. Look inside me." (refrigerator)</li><li>"You sit on me when you eat. Look underneath." (kitchen chair)</li><li>"I have a pillow and a blanket. Check under me." (bed)</li><li>"Water comes out of me when you wash your hands." (sink)</li></ul>
+<h2>Outdoor ideas</h2><ul><li>"Swing high and look low." (swing set)</li><li>"I have a lid and you take me to the curb." (trash can, if safe)</li><li>"Flowers grow in me." (flower pot)</li></ul>
+<h2>Tips</h2><ul><li>For kids who cannot read yet, draw a small picture next to each clue.</li><li>Use one egg color per child if you have several kids, so everyone finds the same number.</li><li>Keep track of how many eggs you hid so none are left behind.</li><li>Make the golden egg prize something small the kids will like.</li></ul>"""),
+dict(slug="class-valentines-ideas",title="Class Valentine Ideas Kids Can Fill In Themselves",prod="valentines-day-party-class-cards-printables",
+ desc="Easy class valentine ideas: fill-in cards, kind messages and small extras that kids can help make.",
+ body="""<p>Class valentine exchanges are easier when kids help. Printed cards with a short message give them something to fill in themselves, and take much less time than making cards from scratch.</p>
+<h2>Plan the numbers first</h2><p>Count the students in the class, then add a few extra for the teacher and for mistakes. Most classes have between 20 and 30 kids.</p>
+<h2>Let kids do the writing</h2><p>Each card has a To and From line. Younger kids can practice writing their own name, and older kids can write a short personal note on the back.</p>
+<h2>Kind message ideas</h2><ul><li>You are sweet!</li><li>You are a great friend</li><li>Hugs and kisses</li><li>Be mine!</li><li>You rock!</li></ul>
+<h2>Small extras to attach</h2><ul><li>A pencil or a small sticker sheet</li><li>A piece of wrapped candy (check the school's food rules first)</li><li>A bookmark the child colors</li></ul>
+<h2>Check the rules</h2><p>Many schools limit candy or require that gifts are the same for every student. Ask the teacher before you buy supplies.</p>"""),
+dict(slug="how-to-set-a-party-table",title="How to Set a Party Table with Place Cards and Table Numbers",prod="party-dinner-table-printables",
+ desc="A simple guide to setting a party table: table numbers, place cards, menus and a welcome sign, with tips for cutting and folding.",
+ body="""<p>A few printed details make a table look planned. Table numbers, place cards and a short menu are easy to print at home and take about an hour to cut and fold.</p>
+<h2>What you need</h2><ul><li>Card stock for place cards and table numbers</li><li>Scissors or a paper trimmer</li><li>A pen or marker for names</li><li>A bone folder or the back of a spoon for crisp folds</li></ul>
+<h2>Step by step</h2><ol><li>Print the pages at 100 percent on US Letter paper, not "fit to page".</li><li>Cut along the light dotted lines.</li><li>Fold the place cards on the middle line and press the crease.</li><li>Write each guest's name by hand.</li><li>Set one card at each seat, and stand the table number in the middle of each table.</li></ol>
+<h2>Where things go</h2><p>Put the welcome sign at the door or on the food table. Place the menu card near the head of the table. A reserved sign marks seats for family or the host.</p>
+<h2>Tips</h2><ul><li>Cut a few extra place cards in case of last-minute guests.</li><li>Write names in pencil first if your handwriting needs practice.</li><li>Do all the cutting the night before so the day goes smoothly.</li></ul>"""),
+dict(slug="birthday-party-banner-and-games",title="Birthday Party Banner and Games You Can Print",prod="birthday-party-banner-table-games-printables",
+ desc="How to make a printable birthday banner and run simple party games like bingo and word scramble.",
+ body="""<p>A banner is the quickest way to make a room look like a party. You can print the letters at home, cut them out and hang them on ribbon in about 30 minutes.</p>
+<h2>Making the banner</h2><ol><li>Print the flag pages on card stock.</li><li>Cut out each flag along the dotted lines.</li><li>Punch two holes at the top of each flag.</li><li>Thread the flags in order on ribbon or twine.</li></ol>
+<p>Hang it where the cake will be, so it shows up in photos.</p>
+<h2>Games that work for mixed ages</h2><ul><li><strong>Birthday bingo:</strong> guests mark items as they happen, such as singing or blowing out candles.</li><li><strong>Word scramble:</strong> a quick seat-based game while guests wait for food.</li><li><strong>Wish cards:</strong> each guest writes a birthday wish for the guest of honor.</li></ul>
+<h2>Tips</h2><ul><li>Keep games under 20 minutes.</li><li>Have small prizes ready for winners.</li><li>Save the wish cards and give them to the birthday person after the party.</li></ul>"""),
+dict(slug="mothers-day-brunch-ideas",title="Mother's Day Brunch Ideas for the Table",prod="mothers-day-brunch-printables",
+ desc="Mother's Day brunch ideas: table setting, coupons for Mom, love notes and simple games for the family.",
+ body="""<p>Mother's Day does not need to be fancy. A set table, a small menu and a few handwritten notes can make the morning feel special.</p>
+<h2>Set the table the night before</h2><p>Put out place cards, a small vase of flowers and a menu card. It saves time in the morning and makes Mom feel looked after.</p>
+<h2>Coupons for Mom</h2><p>Kids can fill in coupons such as "a hug on demand", "breakfast in bed" or "I will do the dishes". Mom can redeem them over the following weeks.</p>
+<h2>Why I love you notes</h2><p>Ask each family member to write one reason they love Mom. Read them aloud at the table or leave them at her seat.</p>
+<h2>Simple brunch menu</h2><ul><li>Pancakes or waffles with fruit</li><li>Egg dish or breakfast casserole</li><li>Muffins or pastries</li><li>Coffee, tea or juice</li></ul>
+<h2>A short game</h2><p>Bingo or a word scramble keeps kids busy while the food finishes cooking.</p>"""),
+dict(slug="graduation-party-ideas",title="Graduation Party Ideas: Table, Banner and Advice Cards",prod="graduation-party-printables",
+ desc="Graduation party ideas: a Congrats Grad banner, table numbers, place cards and advice cards from guests.",
+ body="""<p>A graduation party is mostly about celebrating the graduate, so keep the decorating simple and spend the energy on the people.</p>
+<h2>Banner and welcome sign</h2><p>Hang a Congrats Grad banner behind the food table or at the entrance. Put a welcome sign with the graduate's name and class year by the door.</p>
+<h2>Tables and seating</h2><p>If guests will sit at several tables, number them and add place cards. It helps family members who do not know each other sit together.</p>
+<h2>Wishes and advice cards</h2><p>Leave a stack of cards and pens on each table. Guests write a wish or a tip for the next chapter. Collect them in a box for the graduate to read later.</p>
+<h2>Easy games</h2><p>Bingo and a word scramble give guests something to do between eating and speeches.</p>
+<h2>Timeline tips</h2><ul><li>Order food a week ahead.</li><li>Print and cut paper items two days before.</li><li>Set up the photo display the morning of the party.</li></ul>"""),
+]
+
+byslug={p["slug"]:p for p in P}
+for g_ in GUIDES:
+    p=byslug[g_["prod"]]
+    cta=f'<div class="cols" style="margin-top:30px;background:var(--cream);border-radius:14px;padding:20px"><div><img src="/assets/{p["k"]}.jpg" alt="{html.escape(p["name"])} cover" width="260" loading="lazy"></div><div><h2 style="margin-top:0">{html.escape(p["name"])}</h2><p>{html.escape(p["short"])}</p><p class="price">${p["price"]}</p><a class="btn gold" href="/products/{p["slug"]}.html">See details</a></div></div>'
+    ld={"@context":"https://schema.org","@type":"Article","headline":g_["title"],"author":{"@type":"Organization","name":"Paper Sparks Studio GA"},"publisher":{"@type":"Organization","name":"Paper Sparks Studio GA"}}
+    page(f'/ideas/{g_["slug"]}.html',g_["title"]+" | Paper Sparks Studio GA",g_["desc"],f'<p><a href="/ideas.html">&larr; All ideas</a></p><h1>{html.escape(g_["title"])}</h1>'+g_["body"]+cta,ld,f'/assets/{p["k"]}.jpg')
+items="".join(f'<li style="margin:14px 0"><a href="/ideas/{g_["slug"]}.html"><strong>{html.escape(g_["title"])}</strong></a><br><span style="color:var(--muted)">{html.escape(g_["desc"])}</span></li>' for g_ in GUIDES)
+page("/ideas.html","Party and Printable Ideas | Paper Sparks Studio GA","Simple party ideas and how-to guides for baby showers, Easter, Valentine's Day, birthdays, graduation and Mother's Day.",f'<h1>Party and printable ideas</h1><p>Short, practical guides for planning parties and printing at home.</p><ul style="list-style:none;padding:0">{items}</ul>')
 # about
 page("/about.html","About Paper Sparks Studio GA","Paper Sparks Studio GA is a small Georgia shop making printable PDFs for parties, kids and everyday planning.",
 '''<h1>About Paper Sparks Studio GA</h1><p>We are a small Georgia shop making printable PDFs for parties, kids and everyday planning. We add new sets all the time, including seasonal and baby shower printables.</p><p>Every set is designed to be easy to print at home and easy to use. Tell us what you would like to see next through the <a href="https://payhip.com/papersparksstudio">Payhip shop</a>.</p>''')
@@ -127,7 +192,7 @@ page("/about.html","About Paper Sparks Studio GA","Paper Sparks Studio GA is a s
 page("/policies.html","Policies | Paper Sparks Studio GA","Digital download, license and refund information for Paper Sparks Studio GA.",
 '''<h1>Policies</h1><h2>Digital downloads</h2><p>All products are instant digital downloads. Nothing is shipped.</p><h2>License</h2><p>Personal use only. You may print as many copies as you need for your own home, party, classroom or family. Please do not resell, share or redistribute the files.</p><h2>Refunds</h2><p>Because these are digital files, refunds are handled case by case. If there is a problem with your file, contact us through the <a href="https://payhip.com/papersparksstudio">Payhip shop</a> and we will make it right.</p><h2>Payments</h2><p>Payments and downloads are processed by Payhip. We do not see or store your card details.</p>''')
 open("robots.txt","w").write("User-agent: *\nAllow: /\n"+(f"Sitemap: {DOMAIN}/sitemap.xml\n" if DOMAIN else ""))
-urls=["/","/shop.html","/free.html","/faq.html","/about.html","/policies.html"]+[f"/products/{p['slug']}.html" for p in P]
+urls=["/","/shop.html","/ideas.html","/free.html","/faq.html","/about.html","/policies.html"]+[f"/ideas/{g_['slug']}.html" for g_ in GUIDES]+[f"/products/{p['slug']}.html" for p in P]
 open("sitemap.xml","w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"".join(f"<url><loc>{DOMAIN}{u}</loc></url>\n" for u in urls)+"</urlset>\n")
 if DOMAIN: open("CNAME","w").write(DOMAIN.replace("https://","").replace("http://","")+"\n")
 print("built",len(urls),"pages")
