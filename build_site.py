@@ -2,6 +2,11 @@ import json, sys, html, os
 DOMAIN = os.environ.get("SITE_DOMAIN","").rstrip("/")   # e.g. https://papersparksstudio.com ; blank until chosen
 STORE="https://payhip.com/papersparksstudio"
 P=[
+ dict(slug="baby-shower-table-games-printables",k="baby",name="Baby Shower Table & Games Printable Set",short="Place cards, table tents, bingo, word scramble and wish cards",price="5.99",url="https://payhip.com/b/kFPUi",pages=17,
+  desc="Everything for a sweet baby shower in one printable PDF: welcome sign, table number tents 1-6, 20 fold-over place cards, shower menu cards, 8 different bingo cards, a baby word scramble with answer key, Wishes for Baby and Advice for Mom and Dad cards, thank-you favor tags and a planning checklist.",
+  inside=["Welcome sign","Table number tents 1 to 6","20 fold-over place cards","Shower menu cards","8 different bingo cards","Baby word scramble with host answer key","Wishes for Baby cards","Advice for Mom and Dad cards","Thank-you favor tags","Planning checklist and how-to page"],
+  good="Baby showers, sip and sees, gender reveals and welcome-home parties. Soft gender neutral colors.",
+  note="Names and wishes are written by hand. The pages are not editable on a computer."),
  dict(slug="easter-spring-table-printables",k="easter",name="Easter & Spring Table Printables",short="Place cards, table tents, menus and an egg hunt kit",price="5.99",url="https://payhip.com/b/oTkLB",pages=13,
   desc="Make an Easter brunch or spring party table look special: Happy Easter welcome sign, table number tents 1-6, 20 fold-over place cards, Easter menu cards, 8 egg hunt clue cards, a Golden Egg sign, thank-you favor tags and a brunch checklist.",
   inside=["Happy Easter welcome sign","Table number tents 1 to 6","20 fold-over place cards","Easter menu cards","8 egg hunt clue cards","Golden Egg sign","Thank-you favor tags","Brunch and party checklist","How-to page"],
