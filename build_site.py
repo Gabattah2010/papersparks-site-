@@ -2,6 +2,11 @@ import json, sys, html, os
 DOMAIN = os.environ.get("SITE_DOMAIN","").rstrip("/")   # e.g. https://papersparksstudio.com ; blank until chosen
 STORE="https://payhip.com/papersparksstudio"
 P=[
+ dict(slug="easter-spring-table-printables",k="easter",name="Easter & Spring Table Printables",short="Place cards, table tents, menus and an egg hunt kit",price="5.99",url="https://payhip.com/b/oTkLB",pages=13,
+  desc="Make an Easter brunch or spring party table look special: Happy Easter welcome sign, table number tents 1-6, 20 fold-over place cards, Easter menu cards, 8 egg hunt clue cards, a Golden Egg sign, thank-you favor tags and a brunch checklist.",
+  inside=["Happy Easter welcome sign","Table number tents 1 to 6","20 fold-over place cards","Easter menu cards","8 egg hunt clue cards","Golden Egg sign","Thank-you favor tags","Brunch and party checklist","How-to page"],
+  good="Easter dinners, brunches, church and family gatherings, and spring parties. Soft pastel eggs and flowers.",
+  note="Names and menus are written by hand. The pages are not editable on a computer."),
  dict(slug="party-dinner-table-printables",k="party",name="Party & Dinner Table Printables",short="Table numbers, place cards, menus, welcome sign and more",price="5.99",url="https://payhip.com/b/rQJfX",pages=14,
   desc="Everything you need to set a nicely finished party or dinner table: welcome sign, table numbers 1-12, 20 fold-over place cards, menu cards, reserved signs, thank-you favor tags, a seating chart and a party planning checklist.",
   inside=["Welcome sign","Table numbers 1 to 12","20 fold-over place cards","Menu cards","Reserved signs","Thank-you favor tags","Seating chart for up to 12 tables","Party planning checklist","How-to page"],
