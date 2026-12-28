@@ -2,6 +2,11 @@ import json, sys, html, os
 DOMAIN = os.environ.get("SITE_DOMAIN","").rstrip("/")   # e.g. https://papersparksstudio.com ; blank until chosen
 STORE="https://payhip.com/papersparksstudio"
 P=[
+ dict(slug="birthday-party-banner-table-games-printables",k="birthday",name="Birthday Party Printable Set: Banner, Table & Games",short="Banner, place cards, table tents, bingo and wish cards",price="6.99",url="https://payhip.com/b/3sbLx",pages=20,
+  desc="A bright birthday party kit in one printable PDF: Happy Birthday banner flags, welcome sign, table number tents 1-6, 20 fold-over place cards, party menu cards, 8 different bingo cards, a word scramble with answer key, Birthday Wish and Favorite Memory cards, thank-you favor tags and a planning checklist.",
+  inside=["Happy Birthday banner flags","Welcome sign","Table number tents 1 to 6","20 fold-over place cards","Party menu cards","8 different bingo cards","Word scramble with host answer key","Birthday Wish cards","Favorite Memory cards","Thank-you favor tags","Planning checklist and how-to page"],
+  good="Kids parties, milestone birthdays, family dinners and surprise parties. Bright teal, coral, lavender and yellow.",
+  note="Names and wishes are written by hand. The pages are not editable on a computer."),
  dict(slug="baby-shower-table-games-printables",k="baby",name="Baby Shower Table & Games Printable Set",short="Place cards, table tents, bingo, word scramble and wish cards",price="5.99",url="https://payhip.com/b/kFPUi",pages=17,
   desc="Everything for a sweet baby shower in one printable PDF: welcome sign, table number tents 1-6, 20 fold-over place cards, shower menu cards, 8 different bingo cards, a baby word scramble with answer key, Wishes for Baby and Advice for Mom and Dad cards, thank-you favor tags and a planning checklist.",
   inside=["Welcome sign","Table number tents 1 to 6","20 fold-over place cards","Shower menu cards","8 different bingo cards","Baby word scramble with host answer key","Wishes for Baby cards","Advice for Mom and Dad cards","Thank-you favor tags","Planning checklist and how-to page"],
