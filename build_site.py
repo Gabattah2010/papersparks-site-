@@ -2,6 +2,11 @@ import json, sys, html, os
 DOMAIN = os.environ.get("SITE_DOMAIN","").rstrip("/")   # e.g. https://papersparksstudio.com ; blank until chosen
 STORE="https://payhip.com/papersparksstudio"
 P=[
+ dict(slug="valentines-day-party-class-cards-printables",k="valentines",name="Valentine's Day Party Printable Set: 24 Class Valentines, Banner & Games",short="24 class valentines, banner, place cards, bingo and love notes",price="6.99",url="https://payhip.com/b/AVcEo",pages=23,
+  desc="A sweet Valentine's Day kit in one printable PDF: 24 fill-in valentine cards, Be My Valentine banner flags, welcome sign, table number tents 1-6, 20 fold-over place cards, menu cards, 8 different bingo cards, a word scramble with answer key, Love Note and Reasons I Love You cards, thank-you tags and a planning checklist.",
+  inside=["24 fill-in valentine cards (8 messages)","Be My Valentine banner flags","Welcome sign","Table number tents 1 to 6","20 fold-over place cards","Menu cards","8 different bingo cards","Word scramble with host answer key","Love Note cards","Reasons I Love You cards","Thank-you favor tags","Planning checklist and how-to page"],
+  good="Class valentine exchanges, Galentine's and Valentine's parties, family dinners and kids' activities. Pinks, reds and peach.",
+  note="Names and notes are written by hand. The pages are not editable on a computer."),
  dict(slug="birthday-party-banner-table-games-printables",k="birthday",name="Birthday Party Printable Set: Banner, Table & Games",short="Banner, place cards, table tents, bingo and wish cards",price="6.99",url="https://payhip.com/b/3sbLx",pages=20,
   desc="A bright birthday party kit in one printable PDF: Happy Birthday banner flags, welcome sign, table number tents 1-6, 20 fold-over place cards, party menu cards, 8 different bingo cards, a word scramble with answer key, Birthday Wish and Favorite Memory cards, thank-you favor tags and a planning checklist.",
   inside=["Happy Birthday banner flags","Welcome sign","Table number tents 1 to 6","20 fold-over place cards","Party menu cards","8 different bingo cards","Word scramble with host answer key","Birthday Wish cards","Favorite Memory cards","Thank-you favor tags","Planning checklist and how-to page"],
