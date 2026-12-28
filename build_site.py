@@ -2,6 +2,11 @@ import json, sys, html, os
 DOMAIN = os.environ.get("SITE_DOMAIN","").rstrip("/")   # e.g. https://papersparksstudio.com ; blank until chosen
 STORE="https://payhip.com/papersparksstudio"
 P=[
+ dict(slug="mothers-day-brunch-printables",k="mothersday",name="Mother's Day Brunch Printable Set: Banner, Table, Games & Coupons",short="Banner, place cards, bingo, coupons for Mom and love notes",price="6.99",url="https://payhip.com/b/tSujs",pages=20,
+  desc="A soft floral Mother's Day kit in one printable PDF: Happy Mother's Day banner flags, welcome sign, table number tents 1-6, 20 fold-over place cards, brunch menu cards, 8 different bingo cards, a word scramble with answer key, Coupons for Mom and Why I Love You Mom cards, thank-you tags and a planning checklist.",
+  inside=["Happy Mother's Day banner flags","Welcome sign","Table number tents 1 to 6","20 fold-over place cards","Brunch menu cards","8 different bingo cards","Word scramble with host answer key","Coupons for Mom cards","Why I Love You, Mom cards","Thank-you favor tags","Planning checklist and how-to page"],
+  good="Mother's Day brunches and dinners, church and community events, and gifts from kids to moms, grandmas and aunts.",
+  note="Names and notes are written by hand. The pages are not editable on a computer."),
  dict(slug="graduation-party-printables",k="graduation",name="Graduation Party Printable Set: Banner, Table, Games & Advice Cards",short="Banner, place cards, table tents, bingo and advice cards",price="6.99",url="https://payhip.com/b/EADfl",pages=20,
   desc="A navy and gold graduation party kit in one printable PDF: Congrats Grad banner flags, welcome sign, table number tents 1-6, 20 fold-over place cards, party menu cards, 8 different bingo cards, a word scramble with answer key, Wishes for the Graduate and Advice for the Graduate cards, thank-you tags and a planning checklist.",
   inside=["Congrats Grad banner flags","Welcome sign","Table number tents 1 to 6","20 fold-over place cards","Party menu cards","8 different bingo cards","Word scramble with host answer key","Wishes for the Graduate cards","Advice for the Graduate cards","Thank-you favor tags","Planning checklist and how-to page"],
