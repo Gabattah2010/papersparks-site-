@@ -60,7 +60,7 @@ def page(path,title,desc,body,ld=None,og_img=None):
     h=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{html.escape(title)}</title><meta name="description" content="{html.escape(desc)}">{canon}<meta name="robots" content="index,follow,max-image-preview:large">{og}{ldj}<style>{CSS}</style></head><body>
 <header class="top"><div class="in"><a class="brand" href="/">PAPER SPARKS <span>STUDIO GA</span></a><nav>{NAV}</nav></div></header><div class="bar"></div>
 <main>{body}</main>
-<footer><div class="in"><p><strong>Paper Sparks Studio GA</strong> · Georgia, USA · Instant digital downloads. Nothing is shipped.</p><p><a href="/faq.html">How it works</a><a href="/policies.html">Policies</a><a href="/about.html">About</a><a href="{STORE}">Payhip shop</a></p><p>Payments and downloads are handled securely by Payhip. The budget planner is an organizing tool and is not financial, tax or legal advice.</p></div></footer></body></html>'''
+<footer><div class="in"><p><strong>Paper Sparks Studio GA</strong> · Georgia, USA</p><p><a href="/faq.html">How it works</a><a href="/policies.html">Policies</a><a href="/about.html">About</a><a href="{STORE}">Payhip shop</a></p></div></footer></body></html>'''
     full=os.path.join(*path.strip("/").split("/")) if path.strip("/") else ""
     if path.endswith("/"): out=os.path.join(full,"index.html")
     else: out=full
@@ -74,17 +74,16 @@ f'''<section class="hero"><h1>Printables for every table, party and busy week</h
 <section class="cols" style="margin-top:40px"><div><h2>How it works</h2><ol class="steps"><li>Choose a printable and check out securely on Payhip.</li><li>Download your PDF right away.</li><li>Print at home, cut, fold and fill in by hand.</li></ol></div><div><h2>Why people print them</h2><ul class="tick"><li>Party and dinner tables for any occasion</li><li>Screen-free activities for kids</li><li>Simple planners you can reuse</li><li>Print as many copies as you need for your own use</li></ul></div></section>''',orgld,"/assets/party.jpg")
 # shop
 page("/shop.html","Shop printable PDFs | Paper Sparks Studio GA","All printables: party and dinner table set, wildlife activity pack, kindness challenge and irregular income budget planner.",
-f'<h1>Shop</h1><p>Instant downloads. Print at home.</p><div class="grid">{"".join(card(p) for p in P)}</div><p class="note">More sets are coming, including seasonal and baby shower printables.</p>')
+f'<h1>Shop</h1><p>Instant downloads. Print at home.</p><div class="grid">{"".join(card(p) for p in P)}</div>')
 # product pages
 for p in P:
     ld={"@context":"https://schema.org","@type":"Product","name":p["name"].replace("&","and"),"description":p["desc"],"image":(DOMAIN+f'/assets/{p["k"]}.jpg') if DOMAIN else f'/assets/{p["k"]}.jpg',"brand":{"@type":"Brand","name":"Paper Sparks Studio GA"},"offers":{"@type":"Offer","price":p["price"],"priceCurrency":"USD","availability":"https://schema.org/InStock","url":p["url"]}}
     body=f'''<p><a href="/shop.html">&larr; Shop</a></p><div class="cols"><div><img src="/assets/{p["k"]}.jpg" alt="{html.escape(p["name"])} cover" width="350" height="450"><img src="/assets/{p["k"]}-preview.jpg" alt="Preview of pages inside {html.escape(p["name"])}" loading="lazy" style="margin-top:14px"></div>
-<div><h1 style="color:var(--navy);margin-top:0">{html.escape(p["name"])}</h1><p><span class="pill">{p["pages"]} printable pages</span><span class="pill">US Letter PDF</span><span class="pill">Instant download</span></p><p>{html.escape(p["desc"])}</p><div class="price" style="font-size:1.7rem">${p["price"]}</div><p><a class="btn gold" href="{p["url"]}" rel="noopener">Buy now on Payhip</a></p><p class="note">Secure checkout by Payhip. Your download is available right after payment.</p>
-<h2>What is inside</h2><ul class="tick">{"".join(f"<li>{html.escape(i)}</li>" for i in p["inside"])}</ul><h2>Good for</h2><p>{html.escape(p["good"])}</p><p class="note">{html.escape(p["note"])} Digital download only: nothing is shipped. Colors may look different on screen and printer. For personal use; please do not resell or share the file.</p></div></div>'''
+<div><h1 style="color:var(--navy);margin-top:0">{html.escape(p["name"])}</h1><p><span class="pill">{p["pages"]} printable pages</span><span class="pill">US Letter PDF</span><span class="pill">Instant download</span></p><p>{html.escape(p["desc"])}</p><div class="price" style="font-size:1.7rem">${p["price"]}</div><p><a class="btn gold" href="{p["url"]}" rel="noopener">Buy now on Payhip</a></p><h2>What is inside</h2><ul class="tick">{"".join(f"<li>{html.escape(i)}</li>" for i in p["inside"])}</ul><h2>Good for</h2><p>{html.escape(p["good"])}</p></div></div>'''
     page(f'/products/{p["slug"]}.html',f'{p["name"]} (Printable PDF) | Paper Sparks Studio GA',p["desc"][:155],body,ld,f'/assets/{p["k"]}.jpg')
 # free
 page("/free.html","Free printable sample | Paper Sparks Studio GA","Download a free 5-page sample: place cards, a welcome sign, a maze, kindness bingo and a weekly money check-in.",
-'''<h1>Free printable sample</h1><p>Try before you buy. This free PDF has five pages from our sets: fold-over place cards, a welcome sign, an animal maze, kindness bingo and a weekly money check-in.</p><p><a class="btn gold" href="/free/paper-sparks-free-sample.pdf" download>Download the free sample (PDF)</a></p><p class="note">For personal use. Please do not resell or share the file.</p>''')
+'''<h1>Free printable sample</h1><p>Try before you buy. This free PDF has five pages from our sets: fold-over place cards, a welcome sign, an animal maze, kindness bingo and a weekly money check-in.</p><p><a class="btn gold" href="/free/paper-sparks-free-sample.pdf" download>Download the free sample (PDF)</a></p>''')
 # faq
 page("/faq.html","How it works and FAQ | Paper Sparks Studio GA","How to buy, download and print our PDF printables, and answers to common questions.",
 '''<h1>How it works</h1><ol class="steps"><li>Pick a printable in the shop and click Buy now. You check out securely on Payhip.</li><li>After payment you get your download link right away.</li><li>Print on US Letter paper at 100% (not "fit to page"). Card stock works best for cards and signs.</li><li>Cut, fold and write in your names by hand.</li></ol>
@@ -94,6 +93,7 @@ page("/faq.html","How it works and FAQ | Paper Sparks Studio GA","How to buy, do
 <details><summary>What paper size do I need?</summary><p>US Letter, 8.5 x 11 inches.</p></details>
 <details><summary>Can I print more than one copy?</summary><p>Yes, as many as you need for your own use. Please do not resell or redistribute the files.</p></details>
 <details><summary>I cannot open or download my file.</summary><p>Use the download link Payhip gives you after checkout, or contact us through the Payhip shop and we will help.</p></details>
+<details><summary>Do the colors look the same when printed?</summary><p>Printers and screens differ a little, so colors can vary.</p></details>
 <details><summary>Is the budget planner financial advice?</summary><p>No. It is an organizing tool only. For taxes or financial decisions, ask a qualified professional.</p></details>''')
 # about
 page("/about.html","About Paper Sparks Studio GA","Paper Sparks Studio GA is a small Georgia shop making printable PDFs for parties, kids and everyday planning.",
