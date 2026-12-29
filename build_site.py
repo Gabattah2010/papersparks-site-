@@ -175,6 +175,53 @@ dict(slug="graduation-party-ideas",title="Graduation Party Ideas: Table, Banner 
 <h2>Wishes and advice cards</h2><p>Leave a stack of cards and pens on each table. Guests write a wish or a tip for the next chapter. Collect them in a box for the graduate to read later.</p>
 <h2>Easy games</h2><p>Bingo and a word scramble give guests something to do between eating and speeches.</p>
 <h2>Timeline tips</h2><ul><li>Order food a week ahead.</li><li>Print and cut paper items two days before.</li><li>Set up the photo display the morning of the party.</li></ul>"""),
+dict(slug="galentines-day-party-ideas",title="Galentine's Day Party Ideas You Can Plan in One Evening",prod="valentines-day-party-class-cards-printables",
+ desc="Simple Galentine's Day party ideas: a decorated table, place cards, bingo and love notes for friends, with a short planning timeline.",
+ body="""<p>Galentine's Day is a casual get-together for friends, usually held around February 13 or 14. You do not need a big budget. A nicely set table, a simple menu and one or two games are enough.</p>
+<h2>Set a pretty table</h2><p>Hang a banner, put a welcome sign by the door and set a place card at each seat. Pink, red and peach paper looks cheerful even with plain plates.</p>
+<h2>Keep the menu simple</h2><ul><li>A brunch dish or a one-pot dinner you can make ahead</li><li>A cheese or fruit board</li><li>Something sweet that friends can share</li><li>Coffee, tea or a sparkling drink, plus a non-alcohol option</li></ul>
+<h2>Games that get everyone talking</h2><p>Bingo works well because guests can play while they chat. A word scramble gives people something to do while they wait for food. Give a small prize to the winner.</p>
+<h2>Love notes for friends</h2><p>Hand each guest a few note cards and ask them to write something kind to another friend. Collect and hand them out at the end of the night. It is the part people tend to keep.</p>
+<h2>A simple timeline</h2><ul><li>One week before: send invitations and decide the menu.</li><li>Two days before: print and cut the paper items.</li><li>The day before: shop and set the table.</li><li>The day of: cook, light a candle and enjoy your friends.</li></ul>"""),
+dict(slug="valentines-day-party-games-for-kids",title="Valentine's Day Party Games for Kids You Can Print",prod="valentines-day-party-class-cards-printables",
+ desc="Easy Valentine's Day party games for kids: bingo, word scramble and kindness notes, with tips for running them at home or in class.",
+ body="""<p>Kids' Valentine's parties go best with short games and clear rules. These three need only paper, pens and a few small prizes.</p>
+<h2>1. Valentine bingo</h2><p>Give each child a different bingo card. Call out words or hold up pictures, and children mark them. The first with five in a row says bingo. Using different cards stops everyone from winning at the same time.</p>
+<h2>2. Valentine word scramble</h2><p>Print one sheet per child and set a timer for three to five minutes. Pair younger children with a helper. Keep the answer key handy so you can check the answers quickly.</p>
+<h2>3. Love notes and kind words</h2><p>Each child fills in a short note for someone else, such as a classmate, a sibling or a grandparent. Talk about what makes a kind message before they start.</p>
+<h2>Tips for a calm party</h2><ul><li>Run each game for 10 to 15 minutes at most.</li><li>Put pens or crayons on every table before the children sit down.</li><li>Give small prizes such as stickers or pencils, and make sure every child gets something.</li><li>Check allergy and candy rules before you plan snacks.</li></ul>"""),
+dict(slug="classroom-valentines-party-checklist",title="Classroom Valentine's Party Checklist for Parents and Teachers",prod="valentines-day-party-class-cards-printables",
+ desc="A practical checklist for a classroom Valentine's party: counting cards, school rules, games, snacks and cleanup.",
+ body="""<p>A classroom party is easier when everything is planned ahead. Use this checklist and adjust it to your school's rules.</p>
+<h2>Two weeks before</h2><ul><li>Ask the teacher for the class list, the date and the time slot.</li><li>Ask about school rules for food, candy and gifts.</li><li>Ask about allergies in the class.</li></ul>
+<h2>One week before</h2><ul><li>Count the students and add a few extra cards and one for the teacher.</li><li>Print the cards and let children fill in the To and From lines at home.</li><li>Choose one or two games that fit in 20 minutes.</li></ul>
+<h2>The day before</h2><ul><li>Pack cards, pens, small prizes, napkins and a trash bag.</li><li>Print and cut any table signs or place cards.</li><li>Confirm with the teacher what time you can arrive.</li></ul>
+<h2>The day of</h2><ul><li>Set out cards so each child can deliver their own.</li><li>Run the games with clear, short instructions.</li><li>Have every child take home something small.</li><li>Clear the tables before you leave.</li></ul>
+<h2>Keep it fair</h2><p>Make sure every child receives a card from every classmate who wants to take part, and check with the teacher if any child might feel left out.</p>"""),
+dict(slug="30-day-kindness-challenge-ideas-for-kids",title="30-Day Kindness Challenge Ideas for Kids and Families",prod="kindness-challenge-printable-pack",
+ desc="A list of simple kindness challenge ideas for kids and families, plus tips for keeping a 30-day challenge going.",
+ body="""<p>A kindness challenge gives children one small thing to do each day, such as saying something nice or helping at home. The habit matters more than any one act, so keep each idea small and doable.</p>
+<h2>Ideas to start with</h2><ul><li>Say thank you to a person who helps you.</li><li>Draw a picture for a neighbor.</li><li>Hold the door for someone.</li><li>Ask someone who is alone to play.</li><li>Help set or clear the table without being asked.</li><li>Write a thank-you note to a teacher.</li><li>Share a toy or a snack.</li><li>Give three compliments today.</li><li>Clean up something you did not make.</li><li>Call or write to a grandparent.</li></ul>
+<h2>Keeping it going</h2><ul><li>Pick a set time, such as dinner, to talk about what each person did.</li><li>Use a calendar and tick off each day so children see their progress.</li><li>Skip a day without guilt and pick up the next one.</li></ul>
+<h2>A kindness jar</h2><p>Write each idea on a slip and put them in a jar. Each day, a child draws one. It adds a little surprise and removes the need to decide.</p>
+<h2>Talk about it</h2><p>After each act, ask how it felt and how the other person might have felt. These short chats are where the lesson sticks.</p>"""),
+dict(slug="how-to-budget-with-irregular-income",title="How to Budget When Your Income Changes Every Month",prod="irregular-income-budget-planner",
+ desc="General tips for budgeting with irregular income: plan around your lowest normal month, track payments and decide what to do with a good month.",
+ body="""<p>If your pay changes from month to month, a regular budget can feel useless. These general ideas can help you organize things. This is not financial, tax or legal advice, so ask a qualified professional about your own situation.</p>
+<h2>Start with your lowest normal month</h2><p>Look back at the last several months and find a low month that is normal, not a one-off disaster. Plan your essentials, such as housing, food, transport and minimum payments, around that amount.</p>
+<h2>List your bills by date</h2><p>Write down every bill and its due date on one calendar. Irregular income is easier to manage when you can see exactly what is due and when.</p>
+<h2>Track every payment</h2><p>Write down each payment as it arrives, with the date, the source and the amount. After a few months you can see patterns, such as a slow season or a busy one.</p>
+<h2>Decide in advance what a bigger month means</h2><p>Before a good month arrives, decide what you would do with the extra. For example, cover upcoming bills first, set some aside for savings, then keep a small amount for yourself.</p>
+<h2>Have a slow-month plan</h2><p>Write down what you would cut or delay if income drops, and who you would contact if a bill is at risk. Having the plan on paper makes a hard month less stressful.</p>
+<h2>Review once a month</h2><p>Spend 20 minutes comparing what you planned to what happened. Adjust your baseline if your normal has changed.</p>"""),
+dict(slug="valentines-day-dinner-at-home-table-ideas",title="Valentine's Day Dinner at Home: Table Setting Ideas",prod="valentines-day-party-class-cards-printables",
+ desc="Table setting ideas for a Valentine's Day dinner at home with family: place cards, menus and love notes.",
+ body="""<p>A Valentine's dinner at home can feel special without a reservation. A few printed details and a simple meal are enough to make the evening feel planned.</p>
+<h2>Start with the table</h2><p>Use a plain tablecloth and add a few candles or a small vase. Place cards and a short menu card show that you took time to set the table.</p>
+<h2>Plan a short menu</h2><ul><li>A starter that can be made ahead, such as soup or a salad</li><li>One main dish you already know how to cook</li><li>A dessert that is easy to serve</li></ul>
+<h2>Love notes at each plate</h2><p>Put a short note at each place. Family members can write one thing they appreciate about the person who will sit there. Read them aloud or let each person open theirs after the meal.</p>
+<h2>Include the kids</h2><p>Children can fill in their own cards, help fold the place cards and choose the music. A short game of bingo after dinner keeps the evening fun.</p>
+<h2>Keep it relaxed</h2><p>Set the table early, cook what you are comfortable with and aim to enjoy the time together, not to make everything perfect.</p>"""),
 ]
 
 byslug={p["slug"]:p for p in P}
