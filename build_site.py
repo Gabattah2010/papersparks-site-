@@ -222,6 +222,29 @@ dict(slug="valentines-day-dinner-at-home-table-ideas",title="Valentine's Day Din
 <h2>Love notes at each plate</h2><p>Put a short note at each place. Family members can write one thing they appreciate about the person who will sit there. Read them aloud or let each person open theirs after the meal.</p>
 <h2>Include the kids</h2><p>Children can fill in their own cards, help fold the place cards and choose the music. A short game of bingo after dinner keeps the evening fun.</p>
 <h2>Keep it relaxed</h2><p>Set the table early, cook what you are comfortable with and aim to enjoy the time together, not to make everything perfect.</p>"""),
+dict(slug="valentines-day-bingo-how-to-play",title="How to Play Valentine's Day Bingo With Kids",prod="valentines-day-party-class-cards-printables",
+ desc="How to run Valentine's Day bingo for a class or a family party: setup, rules, prizes and ways to keep every child included.",
+ body="""<p>Bingo is an easy party game because everyone can play at the same time and almost nobody needs help. Here is how to run it for a group of kids.</p>
+<h2>What you need</h2><ul><li>One different bingo card for each player</li><li>Markers such as candy hearts, paper scraps or crayons</li><li>A way to call items, such as slips of paper in a bowl</li></ul>
+<h2>How to play</h2><ol><li>Give each child a card and some markers.</li><li>Pull one item at a time from the bowl and read it aloud.</li><li>Players mark the item if it is on their card.</li><li>The first player with a full row, column or diagonal says "Bingo!"</li><li>Check the card together, then clear the cards and play again.</li></ol>
+<h2>Keep it fair and fun</h2><ul><li>Use different cards so several children do not win at once.</li><li>Play several short rounds so more children get a turn to win.</li><li>Give every child a small prize, not only the winners.</li><li>For younger kids, call the item and show a picture of it.</li></ul>
+<h2>Ideas for prizes</h2><p>Stickers, pencils, a small treat or being the next caller all work well and cost very little.</p>"""),
+dict(slug="how-to-plan-a-valentines-day-party-at-home",title="How to Plan a Valentine's Day Party at Home",prod="valentines-day-party-class-cards-printables",
+ desc="A simple plan for a Valentine's Day party at home: timeline, decorations, games and activities for kids and families.",
+ body="""<p>A Valentine's party at home does not need a big budget. A simple plan and a few printed pieces are enough for an afternoon people enjoy.</p>
+<h2>Two weeks before</h2><p>Pick a date, decide who to invite and print what you need: banner, place cards, menu cards and games. Check how many guests are coming so you print enough cards.</p>
+<h2>One week before</h2><p>Plan the food. Keep it simple, such as sandwiches, fruit and a dessert. Ask guests about allergies and plan around them.</p>
+<h2>The day before</h2><p>Hang the banner, set up the tables and put a place card at each seat. Write out the menu and prepare bingo markers and pens.</p>
+<h2>During the party</h2><ul><li>Greet guests and point them to the games table.</li><li>Run bingo or a word scramble while food is being served.</li><li>Hand out love notes and let guests write one for someone at the party.</li><li>Finish with a short activity, such as thank-you tags with a small treat.</li></ul>
+<h2>Keep it relaxed</h2><p>A party works when guests feel welcome, not when everything is perfect. Plan the schedule, then enjoy it.</p>"""),
+dict(slug="love-note-ideas-for-kids-to-write",title="Love Note Ideas Kids Can Write for Valentine's Day",prod="valentines-day-party-class-cards-printables",
+ desc="Simple love note ideas and sentence starters that help kids write kind Valentine's Day messages for family and friends.",
+ body="""<p>Writing a kind note teaches children to notice what they appreciate in other people. Many kids need a starter sentence to get going, so here are some.</p>
+<h2>Sentence starters</h2><ul><li>"I like it when you..."</li><li>"You make me smile when..."</li><li>"One thing I am thankful for about you is..."</li><li>"You are good at..."</li><li>"My favorite time with you is..."</li></ul>
+<h2>Notes for family</h2><p>Children can thank a parent for a regular thing, such as making breakfast or reading a bedtime story. Small, specific details make the note feel real.</p>
+<h2>Notes for friends and classmates</h2><p>Encourage notes that are kind and specific, such as "You are a great teammate" or "I like sitting with you at lunch." Remind children that every note should be something they would be happy to receive.</p>
+<h2>Tips for younger children</h2><ul><li>Let them dictate the note while an adult writes it.</li><li>Offer two or three sentence starters and let them choose.</li><li>Let them decorate the card after writing.</li></ul>
+<h2>A keepsake</h2><p>Many families keep these notes in a box. Years later they are a record of what mattered to each person.</p>"""),
 ]
 
 byslug={p["slug"]:p for p in P}
