@@ -53,7 +53,7 @@ P=[
   good="Anyone whose pay is not the same every month.",
   note="This is an organizing tool. It is not financial, tax or legal advice."),
 ]
-NAV='<a href="/">Home</a><a href="/shop.html">Shop</a><a href="/ideas.html">Ideas</a><a href="/free.html">Free sample</a><a href="/faq.html">How it works</a><a href="/about.html">About</a>'
+NAV='<a href="/">Home</a><a href="/shop.html">Shop</a><a href="/ideas.html">Ideas</a><a href="/free.html">Free sample</a><a href="/tools/">Free tools</a><a href="/faq.html">How it works</a><a href="/about.html">About</a>'
 CSS="""
 :root{--navy:#1f2d4f;--gold:#c9a24b;--cream:#fbf6ea;--ink:#2b2b2b;--muted:#5f6670}
 *{box-sizing:border-box}body{margin:0;color:var(--ink);background:#fff;font:17px/1.65 system-ui,-apple-system,Segoe UI,sans-serif}
@@ -262,7 +262,7 @@ page("/about.html","About Paper Sparks Studio GA","Paper Sparks Studio GA is a s
 page("/policies.html","Policies | Paper Sparks Studio GA","Digital download, license and refund information for Paper Sparks Studio GA.",
 '''<h1>Policies</h1><h2>Digital downloads</h2><p>All products are instant digital downloads. Nothing is shipped.</p><h2>License</h2><p>Personal use only. You may print as many copies as you need for your own home, party, classroom or family. Please do not resell, share or redistribute the files.</p><h2>Refunds</h2><p>Because these are digital files, refunds are handled case by case. If there is a problem with your file, contact us through the <a href="https://payhip.com/papersparksstudio">Payhip shop</a> and we will make it right.</p><h2>Payments</h2><p>Payments and downloads are processed by Payhip. We do not see or store your card details.</p>''')
 open("robots.txt","w").write("User-agent: *\nAllow: /\n"+(f"Sitemap: {DOMAIN}/sitemap.xml\n" if DOMAIN else ""))
-urls=["/","/shop.html","/ideas.html","/free.html","/faq.html","/about.html","/policies.html"]+[f"/ideas/{g_['slug']}.html" for g_ in GUIDES]+[f"/products/{p['slug']}.html" for p in P]
+urls=["/","/shop.html","/ideas.html","/free.html","/faq.html","/about.html","/policies.html","/tools/"]+[f"/tools/{t}.html" for t in ["bingo-card-maker","days-between-dates","tip-calculator","invoice-maker","markup-margin-calculator","reseller-profit-calculator"]]+[f"/ideas/{g_['slug']}.html" for g_ in GUIDES]+[f"/products/{p['slug']}.html" for p in P]
 open("sitemap.xml","w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"".join(f"<url><loc>{DOMAIN}{u}</loc></url>\n" for u in urls)+"</urlset>\n")
 if DOMAIN: open("CNAME","w").write(DOMAIN.replace("https://","").replace("http://","")+"\n")
 print("built",len(urls),"pages")
